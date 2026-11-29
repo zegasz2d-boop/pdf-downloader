@@ -1,0 +1,11 @@
+# build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# tool output
+pdf_downloads/
+download_log.csv
+playwright-browsers/
